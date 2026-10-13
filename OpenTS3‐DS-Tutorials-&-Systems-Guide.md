@@ -28,6 +28,12 @@ Welcome to the **OpenTS3-DS** tutorials and system expansion directory! This pag
 ## 2. How to Add a New… (Custom Content & Systems)
 
 * **Custom Sim Interaction:** Implementing new action nodes in the entity behavioral tree (`entity.h`).
+* **Map View & Global Soundscape Transition System:** Implementing a seamless World Map View triggered by zooming out (via hardware buttons or UI inputs), featuring dynamic low-poly rendering of neighborhood lots and playing iconic PC soundtrack themes (such as map exploration and ambient themes like *Let's Assimilate*).
+* **Cloud Gazing & Ambient Music Trigger System:** Programming contextual outdoor interactions where a Sim can look up at the clouds or stars by pressing a specific action button, triggering dynamic camera panning and playing iconic atmospheric background themes adapted directly from the PC version.
+* **University & Higher Education System:** Implementing an academic tracking framework for young adult Sims, including lecture attendance, final exams, dorm life mechanics, and degree milestones.
+* **Online Dating & Matchmaking Computer System:** Programming computer and smartphone interfaces that allow Sims to search for romantic partners, schedule blind dates, or manage online relationships (inspired by *The Sims Generations*).
+* **Divorce & Legal Separation Mechanics:** Adding dedicated interaction paths for legal separation, asset division, moving out, and updating family dynamics after a marriage breakdown.
+* **Play & Interactive Hobby Objects:** Expanding social play loops, including interactive board games, video game consoles, tag games, and playful interactions between Sims of all age groups.
 * **Custom Content (CC) & Community Assets Integration:** Importing existing community-made custom content, fan-made clothing packages, and custom furniture objects into the game’s compressed archives (`.arc` files) safely.
 * **Dynamic TV Static & Video Channel System:** Programming a dual-architecture media system—using procedural static noise textures and low-overhead frame loops for the original NDS hardware constraints, while unlocking full MP4/video streaming channels for the native PC port.
 * **Story Progression System (Global World Simulation):** Programming an automated background task manager that simulates life events (marriages, career promotions, moves, and neighborhood aging) for unplayed NPC households in real-time.
@@ -125,4 +131,4 @@ Welcome to the **OpenTS3-DS** tutorials and system expansion directory! This pag
 * **Full Free-Roam Camera Mode:** Removing the Nintendo DS isometric camera locks to enable full 360-degree rotation and unconstrained zoom, matching the PC version of *The Sims 3*.
 * **Advanced Modding Toolkit (Native Modding):** Native support for external editors, runtime script injection, and direct loading from loose folder directories (`/Mods/Packages/`).
 * **Create a Style (CAS / CaSt) Editor:** Adaptation of the real-time texture and color customization tool for furniture and clothing, which was previously infeasible under original NDS RAM limits.
-* **Multiprocessing & Separate Threads:** Utilizing modern multi-core CPUs to handle Sim artificial intelligence, pathfinding, and world progression concurrently without stuttering or frame drops.
+* **Multiprocessamento & Separate Threads:** Utilizing modern multi-core CPUs to handle Sim artificial intelligence, pathfinding, and world progression concurrently without stuttering or frame drops.
