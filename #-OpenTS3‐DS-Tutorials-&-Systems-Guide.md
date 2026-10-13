@@ -27,7 +27,10 @@ Welcome to the **OpenTS3-DS** tutorials and system expansion directory! This pag
 ## 2. How to Add a New… (Custom Content & Systems)
 
 * **Custom Sim Interaction:** Implementing new action nodes in the entity behavioral tree (`entity.h`).
+* **Grim Reaper & Death Arrival System:** Programming a custom NPC event sequence where the Grim Reaper spawns upon a Sim's fatal state, executes a custom animation script, and handles tombstone placement while staying optimized for NDS limits.
+* **Social Worker / Child Protective Services:** Programming an automated service NPC routine that checks household child needs and household funds, triggering a removal event if basic survival criteria fail.
 * **Family & Offspring System (Pregnancy & Children):** Integrating a lightweight family lifecycle framework, tracking genetic traits, parent-child linkages, and age progression stages while keeping data structures lean for NDS memory limits.
+* **Pet & Animal Companion System (Lite Framework):** Integrating lightweight pet entities (dogs/cats) with basic interaction nodes, loyalty tracking, and movement pathfinding adapted for NDS engine constraints.
 * **Dynamic Weather Condition (Rain/Snow):** Bypassing VRAM sprite limits to render particle weather systems (PC Port / DSi enhanced mode).
 * **New Career or Hobby:** Injecting custom career tracks and skill progression tables into the game data structures.
 * **Custom Furniture / Object:** Adding interactive objects with custom 3D models and placement grid logic.
@@ -38,7 +41,6 @@ Welcome to the **OpenTS3-DS** tutorials and system expansion directory! This pag
 * **Custom Plant or Gardening Crop:** Implementing harvestable objects with growth stages and seasonal requirements.
 * **New Recipe / Cooking Dish:** Defining ingredient requirements, cooking skill unlocks, and hunger satisfaction values.
 * **Custom Clothing / Outfit Variant:** Expanding the wardrobe database for CAS (Create-a-Sim) customization.
-* **Custom Pet / Animal Type:** Integrating non-playable animal entities with unique idle animations and social nodes.
 * **Custom Skill Category:** Creating fully tracked abilities (e.g., Logic, Charisma, Painting) with milestone rewards.
 * **Custom Moodlet:** Adding temporary status effects that alter Sim walking animations, expressions, and skill gains.
 * **Custom Death Type:** Programming unique ghost transformations and ghostly behaviors upon specific Sim failures.
@@ -82,7 +84,7 @@ Welcome to the **OpenTS3-DS** tutorials and system expansion directory! This pag
 
 ## 5. Cartridge Budgeting & NDS Limits (Preventing Corruption)
 
-* **Respecting the ~130 MB Baseline:** Keeping expansions lightweight so custom builds stay close to the original *The Sims 3 DS* ROM size (~128-134 MB), preventing filesystem overflow or cart corruption.
+* **Maximizing the 382 MB Free Headroom:** Leveraging the space between the original ROM baseline (~130 MB) and the absolute cart limit safely.
 * **Strict 512 MB Hard Ceiling:** Ensuring that expanded archives (`.arc`) and added assets never exceed the maximum absolute addressable limit of standard NDS cartridges.
 * **File Allocation Table (FAT) Limits:** Maintaining correct sector alignments inside the ROM filesystem table when injecting new scripts or textures.
 * **VRAM Budget Allocation:** Monitoring active texture bindings to strictly respect the 656 KB video memory limit during runtime on original hardware.
