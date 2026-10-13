@@ -11,6 +11,7 @@ Welcome to the **OpenTS3-DS** tutorials and system expansion directory! This pag
 5. **Cartridge Budgeting & NDS Limits (Preventing Corruption)**
 6. **PC-Exclusive Features & Modern Systems**
 7. **Debugging & Testing Tools**
+8. **PC Native Port Exclusive Features**
 
 ---
 
@@ -27,10 +28,17 @@ Welcome to the **OpenTS3-DS** tutorials and system expansion directory! This pag
 ## 2. How to Add a New… (Custom Content & Systems)
 
 * **Custom Sim Interaction:** Implementing new action nodes in the entity behavioral tree (`entity.h`).
+* **Custom Content (CC) & Community Assets Integration:** Importing existing community-made custom content, fan-made clothing packages, and custom furniture objects into the game’s compressed archives (`.arc` files) safely.
+* **Dynamic TV Static & Video Channel System:** Programming a dual-architecture media system—using procedural static noise textures and low-overhead frame loops for the original NDS hardware constraints, while unlocking full MP4/video streaming channels for the native PC port.
+* **Story Progression System (Global World Simulation):** Programming an automated background task manager that simulates life events (marriages, career promotions, moves, and neighborhood aging) for unplayed NPC households in real-time.
+* **Vacation & Travel Destination System:** Implementing a travel menu and temporary sub-world loading architecture allowing Sims to take trips to vacation destinations, rent lodging, and complete localized travel adventures.
+* **Generational Tree & Dynasty Progression (Multi-Generation System):** Leveraging extra cartridge storage to track deep family trees, multi-generational descendant tracking, inherited genetic traits, and dynamic household inheritance across generations without file corruption.
+* **Seasons & Calendar System (Spring/Summer/Fall/Winter):** Programming a persistent calendar cycle that alters ambient lighting, world palette shifts, temperature meters, and environmental triggers across neighborhood maps.
+* **School & Education System:** Implementing active school hours, report cards, grade performance tracking, and bus/carpool drop-off routines for child and teen Sims.
 * **Grim Reaper & Death Arrival System:** Programming a custom NPC event sequence where the Grim Reaper spawns upon a Sim's fatal state, executes a custom animation script, and handles tombstone placement while staying optimized for NDS limits.
 * **Social Worker / Child Protective Services:** Programming an automated service NPC routine that checks household child needs and household funds, triggering a removal event if basic survival criteria fail.
 * **Family & Offspring System (Pregnancy & Children):** Integrating a lightweight family lifecycle framework, tracking genetic traits, parent-child linkages, and age progression stages while keeping data structures lean for NDS memory limits.
-* **Pet & Animal Companion System (Lite Framework):** Integrating lightweight pet entities (dogs/cats) with basic interaction nodes, loyalty tracking, and movement pathfinding adapted for NDS engine constraints.
+* **Pet & Animal Companion System (Lite Framework):** Integrating lightweight pet entities (dogs/cats) with basic interaction nodes, loyalty tracking, and movement pathfinding adapted for the NDS engine constraints.
 * **Dynamic Weather Condition (Rain/Snow):** Bypassing VRAM sprite limits to render particle weather systems (PC Port / DSi enhanced mode).
 * **New Career or Hobby:** Injecting custom career tracks and skill progression tables into the game data structures.
 * **Custom Furniture / Object:** Adding interactive objects with custom 3D models and placement grid logic.
@@ -63,7 +71,7 @@ Welcome to the **OpenTS3-DS** tutorials and system expansion directory! This pag
 * **Resizing Build/Buy Grid Snapshots:** Changing object alignment boundaries and collision boxes during construction mode.
 * **Altering Camera Zoom & Pan Limits:** Expanding or restricting perspective bounds in isometric and free-roam modes.
 * **Modifying UI Touch Sensitivity:** Adjusting hitboxes for touch-screen buttons and inventory drag-and-drop operations.
-* **Adjusting Fire & Hazard Spread Rates:** Changing how quickly environmental emergencies propagate across building materials.
+* **Altering Fire & Hazard Spread Rates:** Changing how quickly environmental emergencies propagate across building materials.
 * **Tweaking Plant Growth Intervals:** Modifying how fast crops mature, wither, or require watering.
 * **Altering Grocery / Store Inventory Pools:** Updating what items appear for purchase in community shop terminals.
 * **Modifying Sleep Recovery Rates:** Adjusting how quickly energy restores when utilizing different bed qualities.
@@ -107,3 +115,14 @@ Welcome to the **OpenTS3-DS** tutorials and system expansion directory! This pag
 * **Headless Ghidra Automation:** Using `tools/ghidra_export_functions.py` for rapid batch symbol analysis.
 * **Assembly Diffing (objdiff):** Comparing compiled C modules against original ROM binaries to track matching decompilation progress byte-by-byte.
 * **Serial Interactive Shell:** Using custom low-level debugging via serial output for environment testing.
+
+---
+
+## 8. PC Native Port Exclusive Features
+
+* **Complete Code Recompilation (Native C++):** Total conversion of the ARM9/ARM7 executable flow into a high-performance native PC binary (without heavy emulation overhead).
+* **Native Ultrawide & 4K Resolution Support:** Complete redesign of the vector UI layout to scale seamlessly on modern widescreen and high-definition monitors.
+* **Full Free-Roam Camera Mode:** Removing the Nintendo DS isometric camera locks to enable full 360-degree rotation and unconstrained zoom, matching the PC version of *The Sims 3*.
+* **Advanced Modding Toolkit (Native Modding):** Native support for external editors, runtime script injection, and direct loading from loose folder directories (`/Mods/Packages/`).
+* **Create a Style (CAS / CaSt) Editor:** Adaptation of the real-time texture and color customization tool for furniture and clothing, which was previously infeasible under original NDS RAM limits.
+* **Multiprocessing & Separate Threads:** Utilizing modern multi-core CPUs to handle Sim artificial intelligence, pathfinding, and world progression concurrently without stuttering or frame drops.
