@@ -13,6 +13,7 @@ Welcome to the **OpenTS3-DS** tutorials and system expansion directory! This pag
 7. **Debugging & Testing Tools**
 8. **PC Native Port Exclusive Features**
 9. **Required Software & Development Tools**
+10. **Critical Bug Fixes & Corruption Removal**
 
 ---
 
@@ -29,6 +30,7 @@ Welcome to the **OpenTS3-DS** tutorials and system expansion directory! This pag
 ## 2. How to Add a New… (Custom Content & Systems)
 
 * **Custom Sim Interaction:** Implementing new action nodes in the entity behavioral tree (`entity.h`).
+* **Full Pet & Animal Companion System (Future Expansions & Modding):** Implementing fully interactive household pets (dogs and cats) featuring distinct need meters (hunger, social, exercise), loyalty tracking, specialized animal behaviors, hunting/digging skills, and custom movement pathfinding optimized for lightweight NDS memory constraints or scaled up for advanced PC expansion.
 * **Map View & Global Soundscape Transition System:** Implementing a seamless World Map View triggered by zooming out (via hardware buttons or UI inputs), featuring dynamic low-poly rendering of neighborhood lots and playing iconic PC soundtrack themes (such as map exploration and ambient themes like *Let's Assimilate*).
 * **Cloud Gazing & Ambient Music Trigger System:** Programming contextual outdoor interactions where a Sim can look up at the clouds or stars by pressing a specific action button, triggering dynamic camera panning and playing iconic atmospheric background themes adapted directly from the PC version.
 * **University & Higher Education System:** Implementing an academic tracking framework for young adult Sims, including lecture attendance, final exams, dorm life mechanics, and degree milestones.
@@ -45,7 +47,6 @@ Welcome to the **OpenTS3-DS** tutorials and system expansion directory! This pag
 * **Grim Reaper & Death Arrival System:** Programming a custom NPC event sequence where the Grim Reaper spawns upon a Sim's fatal state, executes a custom animation script, and handles tombstone placement while staying optimized for NDS limits.
 * **Social Worker / Child Protective Services:** Programming an automated service NPC routine that checks household child needs and household funds, triggering a removal event if basic survival criteria fail.
 * **Family & Offspring System (Pregnancy & Children):** Integrating a lightweight family lifecycle framework, tracking genetic traits, parent-child linkages, and age progression stages while keeping data structures lean for NDS memory limits.
-* **Pet & Animal Companion System (Lite Framework):** Integrating lightweight pet entities (dogs/cats) with basic interaction nodes, loyalty tracking, and movement pathfinding adapted for the NDS engine constraints.
 * **Dynamic Weather Condition (Rain/Snow):** Bypassing VRAM sprite limits to render particle weather systems (PC Port / DSi enhanced mode).
 * **New Career or Hobby:** Injecting custom career tracks and skill progression tables into the game data structures.
 * **Custom Furniture / Object:** Adding interactive objects with custom 3D models and placement grid logic.
@@ -142,3 +143,12 @@ Welcome to the **OpenTS3-DS** tutorials and system expansion directory! This pag
 * **Ghidra:** Advanced reverse engineering framework used for static analysis and disassembling binary executables (`arm9.bin` and overlay segments).
 * **CMake & Native C++ Compilers:** Required toolchain (GCC/Clang or Visual Studio) to build and compile the native PC port binaries.
 * **Node.js & Git:** Essential command-line utilities for running automation scripts, managing repository versions, and handling build tools within development environments like Termux or desktop terminals.
+
+---
+
+## 10. Critical Bug Fixes & Corruption Removal
+
+* **Erradicating Save-File Corruption:** Rewriting the save serialization routine to eliminate random data overwrites and memory pointer overflows that corrupted save files in the original NDS release.
+* **Fixing Infinite Loading Screens & Softlocks:** Patching broken state checks during lot-to-lot transitions and community building travel events that frequently locked up the original game.
+* **Clearing Phantom Pathfinding Obstacles:** Removing erratic grid-blocking bugs where invisible objects permanently obstructed Sim movement routes inside small homes.
+* **Resolving Audio Glitches & Memory Crashes:** Fixing sound buffer overflows caused by rapid menu switching and overlapping audio triggers in the original sound driver.
