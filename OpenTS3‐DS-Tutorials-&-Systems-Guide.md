@@ -12,6 +12,7 @@ Welcome to the **OpenTS3-DS** tutorials and system expansion directory! This pag
 6. **PC-Exclusive Features & Modern Systems**
 7. **Debugging & Testing Tools**
 8. **PC Native Port Exclusive Features**
+9. **Required Software & Development Tools**
 
 ---
 
@@ -119,7 +120,7 @@ Welcome to the **OpenTS3-DS** tutorials and system expansion directory! This pag
 ## 7. Debugging & Testing Tools
 
 * **Headless Ghidra Automation:** Using `tools/ghidra_export_functions.py` for rapid batch symbol analysis.
-* **Assembly Diffing (objdiff):** Comparing compiled C modules against original ROM binaries to track matching decompilation progress byte-by-byte.
+* **Assembly Diffing (CLI Alternatives):** Using terminal-based comparison utilities (`cmp`, custom Python hash checkers) to track compilation progress against original binaries without relying on heavy graphical interfaces.
 * **Serial Interactive Shell:** Using custom low-level debugging via serial output for environment testing.
 
 ---
@@ -132,3 +133,12 @@ Welcome to the **OpenTS3-DS** tutorials and system expansion directory! This pag
 * **Advanced Modding Toolkit (Native Modding):** Native support for external editors, runtime script injection, and direct loading from loose folder directories (`/Mods/Packages/`).
 * **Create a Style (CAS / CaSt) Editor:** Adaptation of the real-time texture and color customization tool for furniture and clothing, which was previously infeasible under original NDS RAM limits.
 * **Multiprocessamento & Separate Threads:** Utilizing modern multi-core CPUs to handle Sim artificial intelligence, pathfinding, and world progression concurrently without stuttering or frame drops.
+
+---
+
+## 9. Required Software & Development Tools
+
+* **Tinke:** Primary tool for exploring, extracting, and repacking proprietary NDS archive formats (`.arc`), textures, localization strings, and files inside the ROM.
+* **Ghidra:** Advanced reverse engineering framework used for static analysis and disassembling binary executables (`arm9.bin` and overlay segments).
+* **CMake & Native C++ Compilers:** Required toolchain (GCC/Clang or Visual Studio) to build and compile the native PC port binaries.
+* **Node.js & Git:** Essential command-line utilities for running automation scripts, managing repository versions, and handling build tools within development environments like Termux or desktop terminals.
